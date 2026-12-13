@@ -1,0 +1,18 @@
+[project]
+name = "actionci"
+type = "web"
+stack = "rust"
+template = "axum"
+ci = "github"
+language = "rust"
+
+[source_host]
+kind = "github"
+repo = "actionplatform/actionci"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true

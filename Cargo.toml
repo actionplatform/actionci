@@ -1,0 +1,17 @@
+[package]
+name = "actionci"
+version = "0.0.0"
+edition = "2021"
+description = "Axum + Tokio"
+license = "Apache-2.0"
+repository = "https://github.com/actionplatform/actionci"
+
+[dependencies]
+axum = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal"] }
+
+[dev-dependencies]
+http-body-util = "0.1"
+tower = { version = "0.5", features = ["util"] }
